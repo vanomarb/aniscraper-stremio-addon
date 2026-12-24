@@ -7,7 +7,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 ## [2.7.0] - 2026-12-24 — The Right Episode, and a Stream Map That Remembers It
 
 ### Added
-- **Stream map.** The add-on remembers which releases match an episode and which file in a pack to play. The next request for that episode skips the search: One Piece S16E12 took 0.09 s instead of 2.5 to 9 s. IMDb, TVDB, TMDB and Kitsu ids of the same episode share it. Off by default; turn it on with `STREAM_MAP=on`.
+- **Stream map.** The add-on remembers which releases match an episode and which file in a pack to play. The next request for that episode skips the search: One Piece S16E12 took 0.09 s instead of 2.5 to 9 s. IMDb, TVDB, TMDB and Kitsu ids of the same episode share it. Off by default; turn it on with `STREAM_MAP=on`. It keeps a release for 60 days after a search last found it, in 50 MB at most, least recently seen out first (`STREAM_MAP_KEEP_DAYS`, `STREAM_MAP_MAX_MB`).
 
 ### Changed
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
@@ -15,6 +15,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **More TsukiHime results.** Episodes are also searched as "E02" and "EP02", the way many donghua groups name them. GuAn episode 2 had no TsukiHime streams before.
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
 - **No key warning on the install page** for a TMDB or TVDB key that works. A rejected key still shows an error.
+- **Results built while AniMap is still looking a show up are kept for an hour at most.** They are served, but never stored in the stream map or as the show's page. Such an answer could be kept for 30 days: a Dragon Ball GT pack for Dragon Ball Super: Beerus.
 
 ### Fixed
 - **Fewer wrong or missing episodes.** Across 7,784 recorded weekly releases, wrong matches fell from 39 to 9, and no correct match was lost. For example:
@@ -28,7 +29,11 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - A Code Geass R2 pack played for season 1.
   - A season pack was offered for any episode of its season. "Re:Zero S04E01-E11" was offered for episode 82.
   - DEAD DEAD DEMONS DEDEDEDE DESTRUCTION and Cyborg 009: The Cyborg Soldier were searched as films.
-- **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch" and "Season 2 49-60". Checked against all 171,091 names in the episode cache.
+  - Umineko was answered with a Higurashi episode, through the "When They Cry" half of its name. Films took their franchise's TV seasons: "Psycho-Pass 2" for Psycho-Pass SS Case.1.
+  - Packs of another season's part were offered for season 1: "Saiyuuki Reload", "Symphogear XV". Record of Lodoss War's TV series now plays as its season 2.
+  - "Apotheosis S2 01-10 (053-062)" was offered for episodes 1 to 10, and EMBER's Misfit S02E10 could be remembered as S02E22.
+  - Episodes of "D.C.II", "9-nine-" and "All Saints Street 2" are found again.
+- **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
 - **A slow or down database no longer delays streams.** Answers took up to 45 s and could be empty; now they take about 3 s.
