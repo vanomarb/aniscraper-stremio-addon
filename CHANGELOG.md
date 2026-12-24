@@ -26,6 +26,9 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - "Season 2 - 12" was read as seasons 2 to 12, "S05E01 to S05E25" as one episode, and "Season 01-05" as season 1 only.
   - Packs played the wrong file: Sakamoto Days 15 played 4, Solo Leveling S2E13 played S2E1, Fairy Tail S1E1 played "100 Years Quest 01", Soul Land S1E1 played 240.
   - A Code Geass R2 pack played for season 1.
+  - A season pack was offered for any episode of its season. "Re:Zero S04E01-E11" was offered for episode 82.
+  - DEAD DEAD DEMONS DEDEDEDE DESTRUCTION and Cyborg 009: The Cyborg Soldier were searched as films.
+- **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch" and "Season 2 49-60". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
 - **A slow or down database no longer delays streams.** Answers took up to 45 s and could be empty; now they take about 3 s.
