@@ -4,6 +4,36 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 
 ---
 
+## [2.7.0] - 2026-12-24 — The Right Episode, and a Stream Map That Remembers It
+
+### Added
+- **A stream map that remembers what a search found** (off by default, turned on with `STREAM_MAP=on`; `shadow` only compares). It keeps which releases are an episode, and which file of a pack plays it, for every id of that episode: IMDb, TVDB, TMDB and Kitsu share one entry. A repeated request is then answered without asking a torrent site: One Piece S16E12 took 0.09 s from the map, and 2.5 to 9 s searching. The map learns only from a pack's file list or a release's own name, and only once AniMap's list of related shows is in, so a spin-off is never saved as the show.
+
+### Changed
+- **Each torrent site has its own search slots.** A slow AnimeTosho page no longer holds up Nyaa.
+- **A request waits for AniMap's list of related shows before it keeps an answer**, up to 8 s when it has found something. Without that list, "Mo Dao Zu Shi Q" was stored as episodes of Mo Dao Zu Shi.
+- **TsukiHime is asked for an episode as "E02" and "EP02" too.** It matches whole words, so "GuAn 02" and "GuAn S01E02" found nothing for "[Shridhuu] GuAn - 一斩苍穹 - E02", and GuAn's episode 2 had no streams there.
+- **Searches spell names the way releases do.** "Nageki no Bourei ha Intai Shitai" is asked as "wa", and a show's short English name is asked too. Let This Grieving Soul Retire went from 2 streams to 6 on AnimeTosho.
+- **The install page no longer warns about a TMDB or TVDB key that AniMap could use.** A key the provider rejects still shows its error.
+
+### Fixed
+- **Many releases played the wrong episode or were left out.** Among them:
+  - The Apothecary Diaries season 3 played season 2.
+  - "Strike Witches 2 - 05" played for season 1.
+  - New episodes of A Mortal's Journey, released as "S05E29" by a group that counts seasons otherwise, played season 5 of 2024. A weekly release now goes to the episode that aired on the day it was uploaded.
+  - Bungo Stray Dogs season 3 was searched one number too low (37 for 38).
+  - Specials that are episodes of the show are found by their number and their code: One Piece 590, A Mortal's Journey 18 to 21.
+  - "Spy x Family Season 2 - 12" was read as seasons 2 to 12, "S05E01 to S05E25" as one episode, and "Season 01-05" as season 1.
+  - Packs played the wrong file: Sakamoto Days episode 15 played 4, Solo Leveling S2E13 played S2E1, Fairy Tail S1E1 played "Fairy Tail 100 Years Quest 01", Soul Land S1E1 played 240.
+  - A Code Geass R2 pack played for season 1.
+  - On 7,784 recorded weekly releases, the number offered for a wrong episode went from 39 to 9, and none that was right before is lost.
+- **A debrid link or key could reach another user's answer.** Each answer now has only its own user's links.
+- **A Kitsu id could play another season's episode from the cache.** `kitsu:12:5` played One Piece 065 after someone had watched season 5 episode 5.
+- **With the database down or slow, answers took up to 45 s and could have no streams.** The database now gets 2 s, the site is asked, and streams come in about 3 s.
+- **One show that AniMap was slow to answer emptied every other show for 30 s.** What is already in memory still answers, and such an empty answer is not kept by Stremio.
+
+---
+
 ## [2.6.7] - 2026-10-12 — Catalog Only: AniScraper as AIOMetadata's Meta Source
 
 ### Added
