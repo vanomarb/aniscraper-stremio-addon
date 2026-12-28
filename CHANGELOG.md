@@ -17,6 +17,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
 - **Spin-offs are no longer saved as the main show.** "Mo Dao Zu Shi Q" stays out of Mo Dao Zu Shi.
 - **More TsukiHime results.** Episodes are also searched as "E02" and "EP02", the way many donghua groups name them. GuAn episode 2 had no TsukiHime streams before.
+- **More releases are found by how groups write a name.** Nyaa is asked in the words that all spellings of a title share, without its signs. "Re:ZERO" missed the releases that write "Re ZERO". Tank Chair episode 10 went from 3 to 8 streams.
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
 
 ### Fixed
