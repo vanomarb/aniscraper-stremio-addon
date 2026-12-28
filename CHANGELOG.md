@@ -19,10 +19,12 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
 
 ### Fixed
-- **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now.
+- **New episodes get the releases that come later.** The first answer for an episode was kept for 30 days, even one from an hour after it came out. Dubs, smaller files and other groups' releases never showed up. Now a new episode is searched again after an hour, then after two, and so on. Short answers from older versions are searched again too.
+- **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now, and so are OVAs inside a season pack.
 - **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
 - **What has no video is left out:** subtitle packs, patches and previews.
-- **AllDebrid shows why it does not play.** It accepts nothing from a server, and pressing play ended in an error.
+- **AllDebrid's library is read again.** AllDebrid had switched off the address that was asked for it. Playing still fails here, because AllDebrid accepts nothing from a server; the player now says so. Before it ended in an error.
+- **A search no longer stops early for streams you would not see:** packs with fewer seeders than your minimum, and resolutions you have turned off.
 - **Fewer wrong or missing episodes.** For example:
   - One Piece played one episode too early from episode 591 (S16E12) on. Packs are found, too, when an app asks by the running number: episode 392 as "S11E392".
   - The Apothecary Diaries season 3 played season 2.
