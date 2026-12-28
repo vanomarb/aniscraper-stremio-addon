@@ -25,6 +25,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **What has no video is left out:** subtitle packs, patches and previews.
 - **AllDebrid's library is read again.** AllDebrid had switched off the address that was asked for it. Playing still fails here, because AllDebrid accepts nothing from a server; the player now says so. Before it ended in an error.
 - **A search no longer stops early for streams you would not see:** packs with fewer seeders than your minimum, and resolutions you have turned off.
+- **Streams without a single seeder no longer push out ones that play.** They only fill up the list now.
 - **Fewer wrong or missing episodes.** For example:
   - One Piece played one episode too early from episode 591 (S16E12) on. Packs are found, too, when an app asks by the running number: episode 392 as "S11E392".
   - The Apothecary Diaries season 3 played season 2.
