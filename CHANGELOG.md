@@ -11,6 +11,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 
 ### Changed
 - **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches.
+- **Searches take half the computing time.** Big packs, like One Piece's with a thousand files, were read anew for every episode.
 - **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
 - **Episodes that air weeks from now no longer hold everybody up.** The torrent site is asked once or twice for them. Before it was about twenty times, in a line that all users share.
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
@@ -19,7 +20,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
 
 ### Fixed
-- **New episodes get the releases that come later.** The first answer for an episode was kept for 30 days, even one from an hour after it came out. Dubs, smaller files and other groups' releases never showed up. Now a new episode is searched again after an hour, then after two, and so on. Short answers from older versions are searched again too.
+- **New episodes get the releases that come later.** The first answer for an episode was kept for 30 days, even one from an hour after it came out. Dubs, smaller files and other groups' releases never showed up. Now a new episode is searched again after an hour, then after two, and so on. Short answers from older versions are searched again too, and so are those with a wrong episode: Naruto Shippuden 52 played 272.
 - **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now, and so are OVAs inside a season pack.
 - **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
 - **What has no video is left out:** subtitle packs, patches and previews.
