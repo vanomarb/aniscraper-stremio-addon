@@ -10,7 +10,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **AniList's names, without a key.** Shows are also searched by the names that AniList has for them, and its list of related shows helps to keep spin-offs and sequels apart.
 
 ### Changed
-- **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches.
+- **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches. The database finds them faster too: for One Piece it used to read 1,400 entries to find one episode. That could take so long that the episode was searched all over again.
 - **Searches take half the computing time.** Big packs, like One Piece's with a thousand files, were read anew for every episode.
 - **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
 - **Episodes that air weeks from now no longer hold everybody up.** The torrent site is asked once or twice for them. Before it was about twenty times, in a line that all users share.
@@ -46,6 +46,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Packs of another season's part were offered for season 1: "Saiyuuki Reload", "Symphogear XV". Record of Lodoss War's TV series now plays as its season 2.
   - "Apotheosis S2 01-10 (053-062)" was offered for episodes 1 to 10, and EMBER's Misfit S02E10 could be remembered as S02E22.
   - Episodes of "D.C.II", "9-nine-" and "All Saints Street 2" are found again.
+  - My Isekai Life missed the releases with its English name. "Dai-2" in the Japanese one is a second job, not a second season. 2.5 Dimensional Seduction missed those that write it "2-5 Jigen no Ririsa".
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
