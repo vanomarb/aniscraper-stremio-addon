@@ -4,21 +4,22 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 
 ---
 
-## [2.7.0] - 2026-12-24 — The Right Episode, and a Stream Map That Remembers It
+## [2.7.0] - 2026-12-28 — The Right Episode, in Time
 
 ### Added
-- **Stream map.** The add-on remembers which releases match an episode and which file in a pack to play. The next request for that episode skips the search: One Piece S16E12 took 0.09 s instead of 2.5 to 9 s. IMDb, TVDB, TMDB and Kitsu ids of the same episode share it. Off by default; turn it on with `STREAM_MAP=on`. It keeps a release for 60 days after a search last found it, in 50 MB at most, least recently seen out first (`STREAM_MAP_KEEP_DAYS`, `STREAM_MAP_MAX_MB`).
+- **AniList's names, without a key.** Shows are also searched by the names that AniList has for them, and its list of related shows helps to keep spin-offs and sequels apart.
 
 ### Changed
+- **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches.
+- **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
-- **Spin-offs are no longer saved as the main show.** The add-on waits up to 8 s for AniMap's list of related shows before saving results, so "Mo Dao Zu Shi Q" stays out of Mo Dao Zu Shi.
+- **Spin-offs are no longer saved as the main show.** "Mo Dao Zu Shi Q" stays out of Mo Dao Zu Shi.
 - **More TsukiHime results.** Episodes are also searched as "E02" and "EP02", the way many donghua groups name them. GuAn episode 2 had no TsukiHime streams before.
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
-- **No key warning on the install page** for a TMDB or TVDB key that works. A rejected key still shows an error.
-- **Results built while AniMap is still looking a show up are kept for an hour at most.** They are served, but never stored in the stream map or as the show's page. Such an answer could be kept for 30 days: a Dragon Ball GT pack for Dragon Ball Super: Beerus.
 
 ### Fixed
-- **Fewer wrong or missing episodes.** Across 7,784 recorded weekly releases, wrong matches fell from 39 to 9, and no correct match was lost. For example:
+- **Fewer wrong or missing episodes.** For example:
+  - One Piece played one episode too early from episode 591 (S16E12) on.
   - The Apothecary Diaries season 3 played season 2.
   - "Strike Witches 2 - 05" played for season 1.
   - New A Mortal's Journey episodes named "S05E29" played the 2024 season 5. Weekly releases now match the episode that aired on their upload day.
@@ -38,6 +39,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
 - **A slow or down database no longer delays streams.** Answers took up to 45 s and could be empty; now they take about 3 s.
 - **One slow show no longer blocks the others for 30 s.**
+- **One stray error no longer stops the server for everybody.**
 
 ---
 
