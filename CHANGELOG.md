@@ -12,14 +12,19 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 ### Changed
 - **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches.
 - **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
+- **Episodes that air weeks from now no longer hold everybody up.** The torrent site is asked once or twice for them. Before it was about twenty times, in a line that all users share.
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
 - **Spin-offs are no longer saved as the main show.** "Mo Dao Zu Shi Q" stays out of Mo Dao Zu Shi.
 - **More TsukiHime results.** Episodes are also searched as "E02" and "EP02", the way many donghua groups name them. GuAn episode 2 had no TsukiHime streams before.
 - **Better name matching.** "ha" is also searched as "wa", and short English titles are searched too. Let This Grieving Soul Retire went from 2 to 6 streams on AnimeTosho.
 
 ### Fixed
+- **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now.
+- **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
+- **What has no video is left out:** subtitle packs, patches and previews.
+- **AllDebrid shows why it does not play.** It accepts nothing from a server, and pressing play ended in an error.
 - **Fewer wrong or missing episodes.** For example:
-  - One Piece played one episode too early from episode 591 (S16E12) on.
+  - One Piece played one episode too early from episode 591 (S16E12) on. Packs are found, too, when an app asks by the running number: episode 392 as "S11E392".
   - The Apothecary Diaries season 3 played season 2.
   - "Strike Witches 2 - 05" played for season 1.
   - New A Mortal's Journey episodes named "S05E29" played the 2024 season 5. Weekly releases now match the episode that aired on their upload day.
