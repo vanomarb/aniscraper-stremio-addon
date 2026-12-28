@@ -14,7 +14,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **Searches take half the computing time.** Big packs, like One Piece's with a thousand files, were read anew for every episode.
 - **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
 - **Episodes that air weeks from now no longer hold everybody up.** The torrent site is asked once or twice for them. Before it was about twenty times, in a line that all users share.
-- **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa.
+- **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa. And a question to Nyaa that gets no answer holds up the others for 8 seconds at most. It was 15.
 - **Spin-offs are no longer saved as the main show.** "Mo Dao Zu Shi Q" stays out of Mo Dao Zu Shi.
 - **More TsukiHime results.** Episodes are also searched as "E02" and "EP02", the way many donghua groups name them. GuAn episode 2 had no TsukiHime streams before.
 - **More releases are found by how groups write a name.** Nyaa is asked in the words that all spellings of a title share, without its signs. "Re:ZERO" missed the releases that write "Re ZERO". Tank Chair episode 10 went from 3 to 8 streams.
