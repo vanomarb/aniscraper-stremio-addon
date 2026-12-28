@@ -38,6 +38,8 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - "Season 2 - 12" was read as seasons 2 to 12, "S05E01 to S05E25" as one episode, and "Season 01-05" as season 1 only.
   - Packs played the wrong file: Sakamoto Days 15 played 4, Solo Leveling S2E13 played S2E1, Fairy Tail S1E1 played "100 Years Quest 01", Soul Land S1E1 played 240.
   - A Code Geass R2 pack played for season 1.
+  - "Ace of Diamond Act II S2" was taken for the show's second season. It is the fourth. "Star Wars: Visions Volume 3" played for season 1.
+  - A pack of Soul Land 1 was offered for Soul Land 2, and an episode of a Gintama spin-off for Gintama.
   - A season pack was offered for any episode of its season. "Re:Zero S04E01-E11" was offered for episode 82.
   - DEAD DEAD DEMONS DEDEDEDE DESTRUCTION and Cyborg 009: The Cyborg Soldier were searched as films.
   - Umineko was answered with a Higurashi episode, through the "When They Cry" half of its name. Films took their franchise's TV seasons: "Psycho-Pass 2" for Psycho-Pass SS Case.1.
