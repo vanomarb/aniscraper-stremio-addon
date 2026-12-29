@@ -64,6 +64,9 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Yu-Gi-Oh! VRAINS gave nothing at all.
   - Digimon Adventure's last eleven episodes took those of Digimon Adventure 02, which was itself searched eleven episodes too far on.
   - Dragon Ball's page had 14 specials and none of its 153 episodes. The third season of Kimi ni Todoke and Cardcaptor Sakura's Clear Card were missing on theirs.
+  - Season packs named by the show's numbers gave nothing, like "One Piece Season 13 - Impel Down [422-458]" and Legend of the Galactic Heroes "Season 4 (087-110)".
+  - Monster's episode 11 was missing in the pack with the most seeders. Its title begins with a number: "511 Kinderheim".
+  - Films and shows that a catalog opens by a "myanimelist:" id gave nothing.
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
