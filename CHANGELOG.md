@@ -23,7 +23,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now, and so are OVAs inside a season pack.
 - **Films get their own releases, not those of the other films in their series.** The first film of a series came with the later ones: Kizumonogatari, Broken Blade, Berserk, Girls und Panzer das Finale, Stand by Me Doraemon. And a file with two TV episodes no longer passes for a film.
 - **Films are found inside packs.** One Piece's films 2, 5 and 7 gave nothing from the pack with the most seeders. The same went for Jujutsu Kaisen 0, SPY×FAMILY CODE: White and two Demon Slayer films. Packs that list their films by name count too, like "80s ANIME Movies Pack". Later films are also looked for by the name of their series, which such packs have: Girls und Panzer das Finale 3 had no streams, and Psycho-Pass SS Case 2 only one. DEAD DEAD DEMONS played its second film for the first.
-- **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
+- **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO. Older shows came up for later ones, too: the first Pokémon series for Pokémon Horizons, JoJo's Bizarre Adventure for Steel Ball Run, the Saint Seiya of 1986 for The Hades Chapter, and To LOVE-Ru for its sequel Darkness.
 - **What has no video is left out:** subtitle packs, patches and previews.
 - **AllDebrid's library is read again.** AllDebrid had switched off the address that was asked for it. Playing still fails here, because AllDebrid accepts nothing from a server; the player now says so. Before it ended in an error.
 - **A search no longer stops early for streams you would not see:** packs with fewer seeders than your minimum, and resolutions you have turned off.
@@ -39,7 +39,8 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Packs played the wrong file: Sakamoto Days 15 played 4, Solo Leveling S2E13 played S2E1, Fairy Tail S1E1 played "100 Years Quest 01", Soul Land S1E1 played 240.
   - A Code Geass R2 pack played for season 1.
   - "Ace of Diamond Act II S2" was taken for the show's second season. It is the fourth. "Star Wars: Visions Volume 3" played for season 1.
-  - A pack of Soul Land 1 was offered for Soul Land 2, and an episode of a Gintama spin-off for Gintama.
+  - A pack of Soul Land 1 was offered for Soul Land 2, an episode of a Gintama spin-off for Gintama, and "Re:Monster" for Monster.
+  - The current season of Battle Through the Heavens gave nothing when it was opened from a Kitsu catalog.
   - A season pack was offered for any episode of its season. "Re:Zero S04E01-E11" was offered for episode 82.
   - DEAD DEAD DEMONS DEDEDEDE DESTRUCTION and Cyborg 009: The Cyborg Soldier were searched as films.
   - Umineko was answered with a Higurashi episode, through the "When They Cry" half of its name. Films took their franchise's TV seasons: "Psycho-Pass 2" for Psycho-Pass SS Case.1.
