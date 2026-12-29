@@ -57,12 +57,14 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Without a debrid key, some packs of The Quintessential Quintuplets, Kakegurui, DanMachi and I Was Reincarnated as the 7th Prince gave nothing. Their files spell the show's name another way.
   - "K-ON!!_Ep7-9", of the second season, came up for the first.
   - Attack on Titan's two Final Chapters gave nothing when they were opened from a Kitsu catalog.
+  - Space Battleship Yamato 2202, the second season of 2199, gave nothing.
   - "Even Given the Worthless Appraiser Class, I'm Actually the Strongest" came up for "Am I Actually the Strongest?".
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
 - **A slow or down database no longer delays streams.** Answers took up to 45 s and could be empty; now they take about 3 s.
 - **One slow show no longer blocks the others for 30 s.**
+- **A busy server no longer breaks off its own questions.** Each had a quarter of a second to get through to a torrent site or a debrid service. When the server was busy for that long, the question failed, and its results were missing.
 - **One stray error no longer stops the server for everybody.**
 
 ---
