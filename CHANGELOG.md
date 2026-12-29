@@ -25,7 +25,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 - **New episodes get the releases that come later.** The first answer for an episode was kept for 30 days, even one from an hour after it came out. Dubs, smaller files and other groups' releases never showed up. Now a new episode is searched again after an hour, then after two, and so on. Short answers from older versions are searched again too, and so are those with a wrong episode: Naruto Shippuden 52 played 272.
 - **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now, and so are OVAs inside a season pack.
 - **Films get their own releases, not those of the other films in their series.** The first film of a series came with the later ones: Kizumonogatari, Broken Blade, Berserk, Girls und Panzer das Finale, Stand by Me Doraemon. And a file with two TV episodes no longer passes for a film.
-- **Films are found inside packs.** One Piece's films 2, 5 and 7 gave nothing from the pack with the most seeders. The same went for Jujutsu Kaisen 0, SPY×FAMILY CODE: White and two Demon Slayer films. Packs that list their films by name count too, like "80s ANIME Movies Pack". DEAD DEAD DEMONS played its second film for the first.
+- **Films are found inside packs.** One Piece's films 2, 5 and 7 gave nothing from the pack with the most seeders. The same went for Jujutsu Kaisen 0, SPY×FAMILY CODE: White and two Demon Slayer films. Packs that list their films by name count too, like "80s ANIME Movies Pack". Later films are also looked for by the name of their series, which such packs have: Girls und Panzer das Finale 3 had no streams, and Psycho-Pass SS Case 2 only one. DEAD DEAD DEMONS played its second film for the first.
 - **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
 - **What has no video is left out:** subtitle packs, patches and previews.
 - **AllDebrid's library is read again.** AllDebrid had switched off the address that was asked for it. Playing still fails here, because AllDebrid accepts nothing from a server; the player now says so. Before it ended in an error.
@@ -60,6 +60,13 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Space Battleship Yamato 2202, the second season of 2199, gave nothing.
   - Yani Neko 11 and 12 could play the two-minute shorts "Yani Neko Mini", which gave nothing themselves.
   - "Even Given the Worthless Appraiser Class, I'm Actually the Strongest" came up for "Am I Actually the Strongest?".
+  - Some groups count on from the last season when a new one begins. "Oshi No Ko S2 - 12" is the first episode of season 2. It was missing there, and played for the twelfth.
+  - HenSuki missed half of its releases. They were taken for the one-minute shorts that came out with it.
+  - Dandivine missed most of its releases: groups write "Juuou Mujin Dandivine", and the databases "Jyuou".
+  - Ace of Diamond: Act II missed most releases of its first season, and its second played the episodes of 2019.
+  - Yu-Gi-Oh! VRAINS gave nothing at all.
+  - Digimon Adventure's last eleven episodes took those of Digimon Adventure 02, which was itself searched eleven episodes too far on.
+  - Dragon Ball's page had 14 specials and none of its 153 episodes. The third season of Kimi ni Todoke and Cardcaptor Sakura's Clear Card were missing on theirs.
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
 - **Kitsu ids could play the wrong season from the cache.** `kitsu:12:5` played One Piece 065.
