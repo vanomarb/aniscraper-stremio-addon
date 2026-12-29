@@ -12,6 +12,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 ### Changed
 - **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches. The database finds them faster too: for One Piece it used to read 1,400 entries to find one episode. That could take so long that the episode was searched all over again. The connections to it stay open now, too: opening one took almost two seconds.
 - **Searches take half the computing time.** Big packs, like One Piece's with a thousand files, were read anew for every episode.
+- **The server no longer stands still for seconds.** Looking for a show's Japanese name in a release could take up to 6 seconds of computing, most of all for films, and everybody else had to wait.
 - **Far fewer answers come too late for Stremio.** A new search hands out what it has found before the server's time runs out, and finishes the rest for the next request. One in four answers used to come too late.
 - **Episodes that air weeks from now no longer hold everybody up.** The torrent site is asked once or twice for them. Before it was about twenty times, in a line that all users share.
 - **Each torrent site is searched on its own.** A slow AnimeTosho no longer delays Nyaa. And a question to Nyaa that gets no answer holds up the others for 8 seconds at most. It was 15.
@@ -23,6 +24,8 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 ### Fixed
 - **New episodes get the releases that come later.** The first answer for an episode was kept for 30 days, even one from an hour after it came out. Dubs, smaller files and other groups' releases never showed up. Now a new episode is searched again after an hour, then after two, and so on. Short answers from older versions are searched again too, and so are those with a wrong episode: Naruto Shippuden 52 played 272.
 - **OVAs, specials, shorts and films get their own releases, not the main show's.** Black Lagoon: Roberta's Blood Trail played season 1, and KonoSuba's OVA the first episode of any season. Releases named "S00E15" or "Specials (01-03)" are found for them now, and so are OVAs inside a season pack.
+- **Films get their own releases, not those of the other films in their series.** The first film of a series came with the later ones: Kizumonogatari, Broken Blade, Berserk, Girls und Panzer das Finale, Stand by Me Doraemon. And a file with two TV episodes no longer passes for a film.
+- **Films are found inside packs.** One Piece's films 2, 5 and 7 gave nothing from the pack with the most seeders. The same went for Jujutsu Kaisen 0, SPY×FAMILY CODE: White and two Demon Slayer films. Packs that list their films by name count too, like "80s ANIME Movies Pack". DEAD DEAD DEMONS played its second film for the first.
 - **Remakes and other shows with the same name are kept apart.** The 1999 Hunter x Hunter came up for the one of 2011, Doraemon (2005) for the show of 1979, Pocket Monsters (2023) for the first Pokémon, and "Demon King Daimao" for MAO.
 - **What has no video is left out:** subtitle packs, patches and previews.
 - **AllDebrid's library is read again.** AllDebrid had switched off the address that was asked for it. Playing still fails here, because AllDebrid accepts nothing from a server; the player now says so. Before it ended in an error.
@@ -46,9 +49,13 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - Packs of another season's part were offered for season 1: "Saiyuuki Reload", "Symphogear XV". Record of Lodoss War's TV series now plays as its season 2.
   - "Apotheosis S2 01-10 (053-062)" was offered for episodes 1 to 10, and EMBER's Misfit S02E10 could be remembered as S02E22.
   - Episodes of "D.C.II", "9-nine-" and "All Saints Street 2" are found again.
-  - My Isekai Life missed the releases with its English name. "Dai-2" in the Japanese one is a second job, not a second season. 2.5 Dimensional Seduction missed those that write it "2-5 Jigen no Ririsa".
+  - My Isekai Life missed the releases with its English name. "Dai-2" in the Japanese one is a second job, not a second season. 2.5 Dimensional Seduction missed those that write it "2-5 Jigen no Ririsa", and its season pack was read as episodes 2 to 5.
   - Long shows opened from a Kitsu catalog missed packs that count each season from 1. Gintama 53 is "S02E04" in the pack with the most seeders. With a debrid service such a pack could play another episode: S02E10 or S03E10 for One Piece 10.
   - Packs like "One Piece S01E1109-E1122", with the English dub, are found for season 22, and so is the episode in them.
+  - Season packs called "Ranma 1-2 S02" are found for every episode of Ranma ½. They were read as episodes 1 and 2.
+  - JoJo's two biggest packs gave nothing from episode 7 of any season on. "Part 01-06" in their names was read as episodes 1 to 6.
+  - Without a debrid key, some packs of The Quintessential Quintuplets, Kakegurui, DanMachi and I Was Reincarnated as the 7th Prince gave nothing. Their files spell the show's name another way.
+  - "K-ON!!_Ep7-9", of the second season, came up for the first.
   - "Even Given the Worthless Appraiser Class, I'm Actually the Strongest" came up for "Am I Actually the Strongest?".
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
