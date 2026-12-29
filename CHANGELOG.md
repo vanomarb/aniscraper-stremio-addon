@@ -6,9 +6,6 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
 
 ## [2.7.0] - 2026-12-28 — The Right Episode, in Time
 
-### Added
-- **AniList's names, without a key.** Shows are also searched by the names that AniList has for them, and its list of related shows helps to keep spin-offs and sequels apart.
-
 ### Changed
 - **Episodes that were asked for before are answered at once.** They no longer wait in line behind new searches. The database finds them faster too: for One Piece it used to read 1,400 entries to find one episode. That could take so long that the episode was searched all over again. The connections to it stay open now, too: opening one took almost two seconds.
 - **Searches take half the computing time.** Big packs, like One Piece's with a thousand files, were read anew for every episode.
