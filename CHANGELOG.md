@@ -58,6 +58,7 @@ All notable changes to the AniScraper (formerly Nyaa Stremio Addon) are document
   - "K-ON!!_Ep7-9", of the second season, came up for the first.
   - Attack on Titan's two Final Chapters gave nothing when they were opened from a Kitsu catalog.
   - Space Battleship Yamato 2202, the second season of 2199, gave nothing.
+  - Yani Neko 11 and 12 could play the two-minute shorts "Yani Neko Mini", which gave nothing themselves.
   - "Even Given the Worthless Appraiser Class, I'm Actually the Strongest" came up for "Am I Actually the Strongest?".
 - **More release names are read.** For example "One_Piece_591_", "| 185v2 |", "14v2 & 15 - Batch", "Season 2 49-60", "Ep 41 - 50", "S04E29~31", "[01-24TV全集]", "Kindaichi … 141 English.mkv", "WGP 10.mkv" and "(2) 第202-252話". Ranges are no longer made up of "01 - 10bit" or "Episode 87 & 276". Checked against all 171,091 names in the episode cache.
 - **Debrid links and keys stay private to each user.** An answer could include another user's link.
